@@ -34,7 +34,7 @@ int main(){
 
 //	printf("%s\n" ,noun);
 //	printf("%s\n",verb);
-//	printf("%s\n", adjective1);
+//	printf("%s\n", adjective1);					// these are optional 
 //	printf("%s\n", adjective2);
 //	printf("%s\n", adjective3);
 
@@ -48,3 +48,4 @@ int main(){
 
 	return 0;
 }
+
